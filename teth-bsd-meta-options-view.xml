@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<view width="300" height="250" title="Options">
+<control type="layout">
+<control type="button" name="btnSetLocationMiddle" left="90" top="10" width="120" height="40" text="Whole Dungeon" actionexpr="clearvar[TethBSDLocation]" />
+<control type="button" name="btnSetLocationMiddle" left="90" top="60" width="120" height="40" text="Middle" actionexpr="setvar[TethBSDLocation, middle]" />
+<control type="button" name="btnSetLocationSide" left="90" top="110" width="120" height="40" text="Side" actionexpr="setvar[TethBSDLocation, side]" />
+<control type="button" name="btnSetLocationBottom" left="90" top="160" width="120" height="40" text="Bottom" actionexpr="setvar[TethBSDLocation, bottom]" />
+</control>
+</view>
